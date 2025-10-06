@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript DOM Practice</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+  <section class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 m-2 lg:m-10 gap-4 p-2 lg:p-5">
+
+    <!-- 1. Change Text on Button Click -->
+    <div class="card card-dash bg-gray-100  ">
+      <div class="card-body text-center">
+        <p id="text" class="bg-[#D1D3D4] p-2 text-[20px] text-[#003161] font-bold rounded-lg ">This is a paragraph.</p>
+        <button id="btn" class="btn btn-primary">Click Me</button>
+      </div>
+    </div>
+    <!-- 2. Toggle Background Color -->
+    <div class="card card-dash bg-gray-100  ">
+      <div class="card-body text-center items-center justify-center">
+        <button id="toggle" class="btn btn-primary">Toggle Background</button>
+
+      </div>
+    </div>
+
+    <!-- 3. Count Button Clicks -->
+    <div class="card card-dash bg-gray-100  ">
+      <div class="card-body text-center">
+        <h1 id="count" class="bg-[#D1D3D4] p-2 text-[20px] text-[#003161] font-bold rounded-lg">0 </h1>
+        <button id="countBtn" class="btn btn-primary"> Increase 1</button>
+
+      </div>
+    </div>
+    <!-- 4. Live Input Preview -->
+    <div class="card card-dash bg-gray-100  ">
+      <div class="card-body text-center">
+        <input type="text" class="input border-none" id="previewInput" placeholder="Type something...">
+        <p id="preview" class="bg-[#D1D3D4] p-2 text-[20px] text-[#003161] font-bold rounded-lg">Preview Your Text</p>
+
+      </div>
+    </div>
+    <!-- 5. Image Changer -->
+    <div class="card card-dash bg-gray-100  ">
+      <div class="card-body items-center">
+        <img id="image" src="images/starry-clear-sky-view-with-nature-landscape.jpg" class="w-40 h-30">
+        <br>
+        <div class="lg:grid grid-cols-2 gap-2">
+          <button id="prev" class="btn btn-primary ">Previous</button>
+          <button id="next" class="btn btn-primary ">Next</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6. Hide and Show Element -->
+    <div class="card card-dash bg-gray-100  ">
+      <div class="card-body text-center justify-center">
+
+        <p id="para" class="bg-[#D1D3D4]  p-2 text-[20px] text-[#003161] font-bold rounded-lg ">This is a paragraph.</p>
+        <button id="hideORShowBtn" class="btn btn-primary ">Hide</button>
+      </div>
+    </div>
+    <!-- 7. Form Validation -->
+    <div class="card card-dash bg-gray-100  ">
+      <div class="card-body text-center justify-center">
+        <form id="myForm" class="flex gap-2 flex-col">
+          <input type="email" id="email" placeholder="Enter email" class="input border-none">
+          <button type="submit" class="btn btn-primary ">Submit</button>
+          <p id="msg" style="color:red;"></p>
+        </form>
+      </div>
+    </div>
+    <!-- 8. Dynamic List -->
+    <div class="card card-dash bg-gray-100  ">
+      <div class="card-body text-center justify-center">
+        <input type="text" id="listInput" placeholder="Add item" class="input border-none">
+        <button id="addListBtn" class="btn btn-primary ">Add</button>
+        <ul id="listContainer"></ul>
+
+      </div>
+    </div>
+    <!--  9. Mouseover Effect-->
+    <div class="card card-dash bg-gray-100  ">
+      <div class="card-body  justify-center items-center">
+        <div id="box" style="width:250px; height:250px; background-color:gray;"></div>
+
+      </div>
+    </div>
+
+
+    <!-- 10. Delete Element -->
+    <div class="card card-dash bg-gray-100  ">
+      <div class="card-body text-center justify-center">
+        <ul id="myList" class="grid  grid-cols-1 gap-2">
+          <li class="bg-[#D1D3D4]  p-2 text-[20px] text-[#003161] font-bold rounded-lg ">Item 1 <br> <button
+              class="del btn btn-primary mt-2 ">Delete Item 1</button></li>
+          <li class="bg-[#D1D3D4]  p-2 text-[20px] text-[#003161] font-bold rounded-lg ">Item 2 <br><button
+              class="del btn btn-primary mt-2">Delete Item 2</button></li>
+          <li class="bg-[#D1D3D4]  p-2 text-[20px] text-[#003161] font-bold rounded-lg ">Item 3 <br><button
+              class="del btn btn-primary mt-2">Delete Item 3</button></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
+
